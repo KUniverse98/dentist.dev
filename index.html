@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dentistry</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<header class="hero">
+    <nav class="floating-nav">
+        <a href="#about">About</a>
+        <a href="#payments">Payments</a>
+        <a href="#account">Profile</a>
+        <a href="#locations">Locations</a>   
+    </nav>
+
+    <h1>Welcome! to my Dentistry Webpage</h1>
+    <p>Since as a child I've always been soo Compelled on my own teeth and the world of Dentistry</p>
+</header>
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="reveal-text">About My Pactice</h2>
+                <p class="lead reveal-text">We work tiredlessly on giving our patients the picture perfect teeths!</p>
+                
+                <div class="mission-grid">
+                    <div class="mission-card reveal-card">
+                        <span class="icon">🦷</span>
+            <h3>Precision Care</h3>
+            <p>Every Smile is unique. We customize treatments using 3D imaging technology.</p>
+        </div>
+        <div class="mission-card reveal-card">
+            <span class="icon">✨</span>
+            <h3>Social Media Ready</h3>
+            <p>Our mission: make everyone camera-confident with veneeers that glow on 4K.</p>
+        </div>
+        <div class="mission-card reveal-card">
+            <span class="icon">😌</span>
+            <h3>Pain-Free Philosophy</h3>
+            <p>Sedation options for anxious patients. Netflix + noise-canceling headphones.</p>
+        </div>
+        </div>
+        </div>
+    </section>
+    <section class="gallery-section">
+        <div class="bg-slide active" style="background-image: url('/dentist/IMG/caroline-.jpg');"></div>
+        <div class="bg-slide" style="background-image: url('/dentist/IMG/jonathan-borba-.jpg');"></div>
+        <div class="bg-slide" style="background-image: url('/dentist/IMG/caroline-1.jpg');"></div>
+
+        <div class="content-overlay">
+            <h2>Our Work</h2>
+            <p>Real Results, Real Smiles</p>
+            <div class="dots">
+                <span class="dot active" onclick="changeSlide(0)"></span>
+                <span class="dot" onclick="changeSlide(1)"></span>
+                <span class="dot" onclick="changeSlide(2)"></span>
+            </div>
+        </div>
+    </section>
+    <script src="index.js"></script>
+</body>
+</html>
